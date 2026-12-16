@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer utilities {
+  @media print {
+    /* Hide all non-printable elements */
+    .no-print {
+      display: none !important;
+    }
+
+    /* Clean full-width printable document */
+    .printable-paper {
+      box-shadow: none !important;
+      border: none !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      max-width: 100% !important;
+      width: 100% !important;
+      background: white !important;
+      color: black !important;
+    }
+
+    body {
+      background: white !important;
+      color: black !important;
+      font-size: 11pt !important;
+      line-height: 1.4 !important;
+    }
+
+    /* Page break handling */
+    .page-break-before {
+      page-break-before: always;
+      break-before: page;
+    }
+
+    .page-break-inside-avoid {
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "PrashnaSetu - School Exam & Blueprint Platform",
+  "description": "PrashnaSetu प्रश्नसेतू - Generate school exam papers, unit tests, and answer rubrics in strict cognitive level sequence (L1 to L6) for Marathi, Hindi, Science, Math, and all school subjects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
